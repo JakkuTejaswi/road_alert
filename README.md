@@ -7,7 +7,6 @@ A civic tech platform for citizens to report potholes, powered by AI (YOLOv8) to
 - Python 3.10+
 - MongoDB instance running locally (port 27017) or remote
 - Cloudinary, Twilio, Google Maps APIs setup
-  
 ## Backend Setup
 
 1. Create a Python virtual environment and activate it:
